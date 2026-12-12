@@ -12,6 +12,6 @@ public class Cliente {
 	public void mostarDatos() {
 		System.out.println("******** CLIENTE: " + this.nombre + " ********");
 		System.out.println("Dirección: " + this.direccion.getCallePrincipal());
-		System.out.println("Número Calle: " + this.direccion.getNumero());
+		//System.out.println("Número Calle: " + this.direccion.getNumero());
 	}
 }
