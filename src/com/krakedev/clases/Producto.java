@@ -11,6 +11,20 @@ public class Producto {
 		this.stock = stock;
 	}
 	
+	public double calcularPrecioConDescuento(double porcentaje) {
+		if(porcentaje < 0 || porcentaje > 100) {
+			return this.precio;
+		}
+		return this.precio - (this.precio*porcentaje)/100;
+	}
+	
+	public boolean hayStock(int cantidad) {
+		if(cantidad > 0 && cantidad <= this.stock) {
+			return true;
+		}
+		return false;
+	}
+	
 	public String getNombre() {
 		return nombre;
 	}
