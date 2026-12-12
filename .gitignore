@@ -1,17 +1,4 @@
-# Archivos de Eclipse
-.metadata/
-**/.metadata/
 bin/
-**/bin/
-
-# Archivos compilados de Java
-*.class
-
-# Logs y temporales
-*.log
-*.tmp
-*.bak
-
-# Sistema operativo
-.DS_Store
-Thumbs.db
+.settings/
+.project
+.classpath
